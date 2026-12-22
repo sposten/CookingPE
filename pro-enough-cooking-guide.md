@@ -1841,7 +1841,7 @@ Some habits that reliably save money:
 - Beans, eggs, lentils and tofu some nights in place of meat.
 - Never shopping hungry. It's an old joke because it's true.
 
-For a reality check on your total, USDA publishes monthly **food plan** costs at four spending levels. In mid-2026, news reports put the figure for a reference family of four at roughly \$1,000 a month on the cheapest plan. Look up the current report for your own household. The Pro Enough Guide to Getting Your Money Organized covers the rest of the budget.
+For a reality check on your total, USDA publishes monthly **food plan** costs at four spending levels. In May 2026, its cheapest plan (the Thrifty Food Plan) came to about \$1,018 a month for a reference family of four: two adults and two school-age children. Look up the current report for your own household. The Pro Enough Guide to Getting Your Money Organized covers the rest of the budget.
 
 #### What the Dates Mean
 
