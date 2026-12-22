@@ -1,0 +1,55 @@
+{
+ "_help": "Day 0 is Sunday. cook: [recipe, scale, {options}]. eat: [meal, dish, portions]. A dish cooked this week is its recipe id; a dish from the freezer is 'frozen:<id>'. Portions are for the two of them unless guests are listed.",
+ "people": 2,
+ "basics": {"title":"Breakfasts, sandwiches and snacks",
+   "items":[["oats",360],["milk",900],["banana",840],["egg",300],["bread",720],["yogurt",907],["peanut_butter",130],["apple",1080]]},
+ "weeks": [
+  {"n":1,"title":"The basics","shops":[{"day":0,"title":"Sunday shop","days":[0,6]}],
+   "extras":[[1,"greens",142],[6,"egg",200]],
+   "days":[
+    {"cook":[["sheet_chicken",1]],"eat":[["dinner","sheet_chicken",2]]},
+    {"cook":[["pasta",1],["vinaigrette",0.5]],"eat":[["lunch","sheet_chicken",2],["dinner","pasta",2],["dinner","vinaigrette",2]],"note":"green salad"},
+    {"cook":[["frittata",1]],"eat":[["lunch","pasta",2],["dinner","frittata",2],["dinner","vinaigrette",2]],"note":"the rest of the salad"},
+    {"cook":[["lentil_soup",1]],"eat":[["lunch","frittata",2],["dinner","lentil_soup",2]],"freeze":[["lentil_soup",2]],"note":"toast"},
+    {"cook":[["rice",1],["stir_fry",1]],"eat":[["lunch","lentil_soup",2],["dinner","stir_fry",2],["dinner","rice",2]]},
+    {"eat":[["lunch","stir_fry",2],["lunch","rice",2]],"flex":{"dinner":"Night off: takeout"}},
+    {"eat":[],"flex":{"dinner":"Breakfast for dinner: eggs on toast (4 eggs), fruit"}}
+   ]},
+  {"n":2,"title":"Cook once, eat twice","shops":[{"day":0,"title":"Sunday shop","days":[0,6]}],
+   "extras":[[2,"greens",142]],
+   "freeze_on_arrival":["ground"],
+   "days":[
+    {"cook":[["roast_chicken",1],["roast_veg",1]],"eat":[["dinner","roast_chicken",2],["dinner","roast_veg",2]]},
+    {"cook":[["chickpea",1],["rice",2],["stock",1]],"eat":[["lunch","roast_chicken",2],["lunch","roast_veg",2],["dinner","chickpea",2],["dinner","rice",2]],"freeze":[["stock",8]],"note":"stock simmers while you eat"},
+    {"cook":[["salmon",0.5],["vinaigrette",0.5]],"eat":[["lunch","chickpea",2],["lunch","rice",2],["dinner","salmon",2],["dinner","vinaigrette",4]],"note":"big green salad, toast"},
+    {"cook":[["fried_rice",1]],"eat":[["dinner","fried_rice",2]],"flex":{"lunch":"Sandwiches"}},
+    {"eat":[["lunch","fried_rice",2],["dinner","frozen:lentil_soup",2]],"note":"toast"},
+    {"eat":[],"flex":{"lunch":"Sandwiches","dinner":"Night off: takeout"}},
+    {"cook":[["chili",1]],"eat":[["dinner","chili",2]],"freeze":[["chili",4]]}
+   ]},
+  {"n":3,"title":"The week that fights back","shops":[{"day":0,"title":"Sunday shop","days":[0,6]}],
+   "extras":[[2,"greens",142],[3,"tortilla",100]],
+   "days":[
+    {"cook":[["beans",1],["cutlets",1],["roast_veg",1]],"eat":[["lunch","chili",2],["dinner","cutlets",2],["dinner","roast_veg",2]],"freeze":[["beans",4]],"note":"beans soaked since Saturday night"},
+    {"cook":[["lentil_soup",1,{"swap":["water","stock",1200]}]],"eat":[["lunch","cutlets",2],["lunch","roast_veg",2],["dinner","lentil_soup",2]],"freeze":[["lentil_soup",2]],"note":"made with 5 cups of the stock"},
+    {"cook":[["chops",0.5],["rice",1],["vinaigrette",0.5]],"eat":[["lunch","lentil_soup",2],["dinner","chops",2],["dinner","rice",2],["dinner","vinaigrette",4]],"note":"big green salad"},
+    {"eat":[["lunch","beans",2],["dinner","frozen:chili",2],["dinner","rice",2]],"lunch_note":"in tortillas, 2 each"},
+    {"cook":[["frittata",1]],"eat":[["dinner","frittata",2]],"flex":{"lunch":"Sandwiches"}},
+    {"eat":[["lunch","frittata",2]],"flex":{"dinner":"Night off: takeout"}},
+    {"cook":[["focaccia",1],["pasta",1]],"eat":[["dinner","pasta",2],["dinner","focaccia",2]],"freeze":[["focaccia",4]],"note":"a rehearsal for week 4's bread"}
+   ]},
+  {"n":4,"title":"The dinner party","guests_day":6,
+   "shops":[{"day":0,"title":"Sunday shop","days":[0,4]},{"day":4,"title":"Thursday party shop","days":[5,6]}],
+   "extras":[[4,"tortilla",150],[4,"egg",200],[6,"greens",284]],
+   "days":[
+    {"cook":[["sheet_chicken",1]],"eat":[["lunch","pasta",2],["lunch","focaccia",2],["dinner","sheet_chicken",2]]},
+    {"cook":[["rice",1],["stir_fry",1]],"eat":[["lunch","sheet_chicken",2],["dinner","stir_fry",2],["dinner","rice",2]]},
+    {"cook":[["salmon",0.5],["roast_veg",0.5]],"eat":[["lunch","stir_fry",2],["lunch","rice",2],["dinner","salmon",2],["dinner","roast_veg",2]]},
+    {"eat":[["lunch","frozen:lentil_soup",2],["dinner","frozen:chili",2],["dinner","frozen:focaccia",4]]},
+    {"eat":[["dinner","frozen:beans",2]],"flex":{"lunch":"Sandwiches"},"note":"bean and egg tacos: 6 tortillas, 4 eggs"},
+    {"cook":[["braise",1]],"eat":[["lunch","frozen:beans",2]],"lunch_note":"on toast","flex":{"dinner":"Night off: takeout, while the braise cooks"}},
+    {"cook":[["focaccia",1],["crisp",1],["chickpea",1],["braise_reheat",0],["rice",1.5],["roast_veg",1.5],["vinaigrette",1]],"guests":4,
+     "eat":[["dinner","braise",5],["dinner","chickpea",1],["dinner","rice",6],["dinner","roast_veg",6],["dinner","focaccia",6],["dinner","crisp",6],["dinner","vinaigrette",8]],"note":"green salad"}
+   ]}
+ ]
+}

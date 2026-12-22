@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="367.092766pt" height="269.424pt" viewBox="0 0 367.092766 269.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 269.424 
+L 367.092766 269.424 
+L 367.092766 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.339064 255.441447 
+L 188.972426 255.441447 
+Q 190.328936 255.441447 190.328936 254.084936 
+L 190.328936 15.339064 
+Q 190.328936 13.982553 188.972426 13.982553 
+L 15.339064 13.982553 
+Q 13.982553 13.982553 13.982553 15.339064 
+L 13.982553 254.084936 
+Q 13.982553 255.441447 15.339064 255.441447 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #ffffff; stroke: #0f172a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 20.765106 66.886468 
+L 183.546383 66.886468 
+L 183.546383 20.765106 
+L 20.765106 20.765106 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #dbeafe; stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 20.765106 115.720851 
+L 183.546383 115.720851 
+L 183.546383 72.312511 
+L 20.765106 72.312511 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #dbeafe; stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 20.765106 178.12034 
+L 183.546383 178.12034 
+L 183.546383 121.146894 
+L 20.765106 121.146894 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: url(#heded57fa89); stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 20.765106 247.302383 
+L 183.546383 247.302383 
+L 183.546383 184.902894 
+L 20.765106 184.902894 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #ffffff; stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 224.241702 255.441447 
+L 349.040681 255.441447 
+Q 350.397191 255.441447 350.397191 254.084936 
+L 350.397191 15.339064 
+Q 350.397191 13.982553 349.040681 13.982553 
+L 224.241702 13.982553 
+Q 222.885191 13.982553 222.885191 15.339064 
+L 222.885191 254.084936 
+Q 222.885191 255.441447 224.241702 255.441447 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #ffffff; stroke: #0f172a; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 232.380766 88.590638 
+L 340.901617 88.590638 
+L 340.901617 20.765106 
+L 232.380766 20.765106 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #ffffff; stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 232.380766 164.555234 
+L 340.901617 164.555234 
+L 340.901617 96.729702 
+L 232.380766 96.729702 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #ffffff; stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 232.380766 240.51983 
+L 340.901617 240.51983 
+L 340.901617 172.694298 
+L 232.380766 172.694298 
+z
+" clip-path="url(#p7a85f95a29)" style="fill: #ffffff; stroke: #64748b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_11">
+     <path d="M 29.191409 59.091393 
+L 175.120081 59.091393 
+L 175.120081 28.560182 
+L 29.191409 28.560182 
+z
+" style="fill: #dbeafe"/>
+    </g>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(73.174104 40.689117)">TOP SHELF</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(30.661409 53.440465)">leftovers and ready-to-eat food</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_12">
+     <path d="M 30.459612 109.282286 
+L 173.851877 109.282286 
+L 173.851877 78.751075 
+L 30.459612 78.751075 
+z
+" style="fill: #dbeafe"/>
+    </g>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(63.939846 90.87673)">MIDDLE SHELF</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(31.929612 103.631359)">dairy, eggs in their carton, tofu</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_13">
+     <path d="M 39.120471 171.797025 
+L 165.191018 171.797025 
+L 165.191018 127.470209 
+L 39.120471 127.470209 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(61.415745 139.599144)">BOTTOM SHELF</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(40.590471 152.350492)">raw meat, poultry and fish,</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(62.770901 166.082113)">on a rimmed tray</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_14">
+     <path d="M 62.261487 231.368244 
+L 142.050002 231.368244 
+L 142.050002 200.837033 
+L 62.261487 200.837033 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(75.514456 212.962687)">DRAWERS</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(63.731487 225.717316)">vegetables | fruit</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(270.891191 51.681168)">DOOR</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(243.467324 63.109147)">the warmest spot</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(239.665996 127.645661)">mustard, soy sauce,</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(246.372051 139.073845)">other condiments</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(247.538535 203.610257)">drinks and butter</text>
+    <text style="font-size: 10.5px; font-family: 'Arial'; fill: #0f172a" transform="translate(232.661348 215.038236)">(no eggs, no raw meat)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7a85f95a29">
+   <rect x="7.2" y="7.2" width="352.692766" height="255.024"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="heded57fa89" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffedd5"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #64748b; stroke: #64748b; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

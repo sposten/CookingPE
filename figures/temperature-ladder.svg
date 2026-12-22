@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="412.88925pt" height="347.04pt" viewBox="0 0 412.88925 347.04" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 347.04 
+L 412.88925 347.04 
+L 412.88925 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 101.502 334.51776 
+L 141.399 334.51776 
+L 141.399 20.5056 
+L 101.502 20.5056 
+z
+" clip-path="url(#p9d0010ca74)" style="fill: #ffffff; stroke: #0f172a; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 101.502 270.65088 
+L 141.399 270.65088 
+L 141.399 137.59488 
+L 101.502 137.59488 
+z
+" clip-path="url(#p9d0010ca74)" style="fill: url(#he5a0f2c175); stroke: #ea580c; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 141.399 323.87328 
+L 152.28 323.87328 
+L 163.161 323.87328 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 96.0615 323.87328 
+L 101.502 323.87328 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 141.399 270.65088 
+L 152.28 270.65088 
+L 163.161 270.65088 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 96.0615 270.65088 
+L 101.502 270.65088 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 141.399 204.12288 
+L 152.28 204.12288 
+L 163.161 204.12288 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 96.0615 204.12288 
+L 101.502 204.12288 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 141.399 137.59488 
+L 152.28 145.57824 
+L 163.161 145.57824 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 96.0615 145.57824 
+L 101.502 137.59488 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 141.399 130.94208 
+L 152.28 128.94624 
+L 163.161 128.94624 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 96.0615 128.94624 
+L 101.502 130.94208 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 141.399 110.98368 
+L 152.28 112.31424 
+L 163.161 112.31424 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 96.0615 112.31424 
+L 101.502 110.98368 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 141.399 104.33088 
+L 152.28 95.68224 
+L 163.161 95.68224 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 96.0615 95.68224 
+L 101.502 104.33088 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 141.399 64.41408 
+L 152.28 64.41408 
+L 163.161 64.41408 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 96.0615 64.41408 
+L 101.502 64.41408 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 141.399 41.79456 
+L 152.28 41.79456 
+L 163.161 41.79456 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 96.0615 41.79456 
+L 101.502 41.79456 
+" clip-path="url(#p9d0010ca74)" style="fill: none; stroke: #0f172a; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_4">
+     <path d="M 136.551047 232.164443 
+L 136.551047 176.081318 
+L 106.349953 176.081318 
+L 106.349953 232.164443 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #0f172a" transform="translate(118.025695 230.124443) rotate(-90)">DANGER</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; fill: #0f172a" transform="translate(131.086242 220.789755) rotate(-90)">ZONE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="326.590565" transform="rotate(-0 166.788 326.590565)">Freezer: 0°F or below</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="326.461171" transform="rotate(-0 94.248 326.461171)">0°F / -18°C</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="273.368063" transform="rotate(-0 166.788 273.368063)">Refrigerator: 40°F or below</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="273.238771" transform="rotate(-0 94.248 273.238771)">40°F / 4°C</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="206.840165" transform="rotate(-0 166.788 206.840165)">Above 90°F outside: 1 hour, not 2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="206.710771" transform="rotate(-0 94.248 206.710771)">90°F / 32°C</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="148.295525" transform="rotate(-0 166.788 148.295525)">Keep hot food at 140°F or above</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="148.166131" transform="rotate(-0 94.248 148.166131)">140°F / 60°C</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="131.663525" transform="rotate(-0 166.788 131.663525)">Whole cuts of beef, pork, lamb + 3 min rest; fish</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="131.534131" transform="rotate(-0 94.248 131.534131)">145°F / 63°C</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="115.031423" transform="rotate(-0 166.788 115.031423)">Ground beef, pork, lamb; egg dishes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="114.902131" transform="rotate(-0 94.248 114.902131)">160°F / 71°C</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="98.399423" transform="rotate(-0 166.788 98.399423)">All poultry; leftovers and casseroles</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="98.270131" transform="rotate(-0 94.248 98.270131)">165°F / 74°C</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="67.131263" transform="rotate(-0 166.788 67.131263)">Where tough cuts turn tender (about 195–205°F)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="67.001971" transform="rotate(-0 94.248 67.001971)">195°F / 91°C</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #0f172a" x="166.788" y="44.511743" transform="rotate(-0 166.788 44.511743)">Water boils (sea level)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Arial'; text-anchor: end; fill: #0f172a" x="94.248" y="44.382451" transform="rotate(-0 94.248 44.382451)">212°F / 100°C</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9d0010ca74">
+   <rect x="7.2" y="7.2" width="362.7" height="332.64"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="he5a0f2c175" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffedd5"/>
+   <path d="M -36 36 
+L 36 -36 
+M -32 40 
+L 40 -32 
+M -28 44 
+L 44 -28 
+M -24 48 
+L 48 -24 
+M -20 52 
+L 52 -20 
+M -16 56 
+L 56 -16 
+M -12 60 
+L 60 -12 
+M -8 64 
+L 64 -8 
+M -4 68 
+L 68 -4 
+M 0 72 
+L 72 0 
+M 4 76 
+L 76 4 
+M 8 80 
+L 80 8 
+M 12 84 
+L 84 12 
+M 16 88 
+L 88 16 
+M 20 92 
+L 92 20 
+M 24 96 
+L 96 24 
+M 28 100 
+L 100 28 
+M 32 104 
+L 104 32 
+M 36 108 
+L 108 36 
+" style="fill: #ea580c; stroke: #ea580c; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>
