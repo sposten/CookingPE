@@ -1090,6 +1090,8 @@ Fish is good food, and some of it carries mercury. FDA and EPA advise people who
 
 ## Part 4: Twenty Master Recipes
 
+<style>h4 + p:has(+ table) { break-after: avoid; page-break-after: avoid; }</style>
+
 These twenty dishes cover most of what a home cook needs. They were chosen because each teaches a method you can reuse: learn the braise and you've learned fifty braises.
 
 **How to read them.** Weights come first because they're more reliable, with US measures beside them. Salt is **fine salt** at 6 g per teaspoon (Section 9). Eggs are large. Butter is unsalted. Oven temperatures are for a regular oven, not convection. Serving counts are honest dinner portions, and some people will want more. "Allergens" lists which of the US nine the *listed* ingredients normally contain, before variations. Check your own labels.
